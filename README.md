@@ -1,16 +1,15 @@
-## Hi there 👋
+# Howdy, I'm MccallDawn850
 
-<!--
-**MccallDawn850/MccallDawn850** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mobile developer. Terminal dweller.
 
-Here are some ideas to get you started:
+Hey all — Computer engineering student · TypeScript & React · native Indonesian, fluent Russian · football ⚡ 🍵
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Languages:** Speaks Japanese
+
+**Fun fact:** I name my servers after Greek gods.
+
+**Things I'm into:** developer tooling, type systems and Linux
+
+**Right now:** Building a game prototype; Learning R and Python; Exploring open source.
+
+**Tech I use:** Rust & Linux, TypeScript, React & Node.js, Rust & WebAssembly, Swift & iOS, Python & Django
